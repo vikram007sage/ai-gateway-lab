@@ -1,0 +1,265 @@
+[
+  {
+    "requests": 1000,
+    "complex_share": 0.0,
+    "paired": 432,
+    "standard": {
+      "access": 357,
+      "standard": 432,
+      "budget": 171,
+      "deadline": 40
+    },
+    "routed": {
+      "access": 357,
+      "standard": 40,
+      "compact": 584,
+      "budget": 14,
+      "deadline": 5
+    },
+    "routed_redactions": 584,
+    "standard_usd": 0.450438,
+    "routed_usd": 0.132013,
+    "savings_pct": 70.69,
+    "standard_mean_ms": 1709,
+    "routed_mean_ms": 1024
+  },
+  {
+    "requests": 1000,
+    "complex_share": 0.1,
+    "paired": 432,
+    "standard": {
+      "access": 357,
+      "standard": 432,
+      "budget": 171,
+      "deadline": 40
+    },
+    "routed": {
+      "access": 357,
+      "standard": 82,
+      "compact": 524,
+      "budget": 30,
+      "deadline": 7
+    },
+    "routed_redactions": 565,
+    "standard_usd": 0.450408,
+    "routed_usd": 0.165591,
+    "savings_pct": 63.24,
+    "standard_mean_ms": 1709,
+    "routed_mean_ms": 1096
+  },
+  {
+    "requests": 1000,
+    "complex_share": 0.2,
+    "paired": 432,
+    "standard": {
+      "access": 357,
+      "standard": 432,
+      "budget": 171,
+      "deadline": 40
+    },
+    "routed": {
+      "access": 357,
+      "standard": 114,
+      "compact": 466,
+      "budget": 51,
+      "deadline": 12
+    },
+    "routed_redactions": 537,
+    "standard_usd": 0.450399,
+    "routed_usd": 0.192732,
+    "savings_pct": 57.21,
+    "standard_mean_ms": 1709,
+    "routed_mean_ms": 1154
+  },
+  {
+    "requests": 1000,
+    "complex_share": 0.3,
+    "paired": 432,
+    "standard": {
+      "access": 357,
+      "standard": 432,
+      "budget": 171,
+      "deadline": 40
+    },
+    "routed": {
+      "access": 357,
+      "standard": 162,
+      "compact": 400,
+      "budget": 69,
+      "deadline": 12
+    },
+    "routed_redactions": 522,
+    "standard_usd": 0.450381,
+    "routed_usd": 0.227726,
+    "savings_pct": 49.44,
+    "standard_mean_ms": 1709,
+    "routed_mean_ms": 1232
+  },
+  {
+    "requests": 1000,
+    "complex_share": 0.4,
+    "paired": 432,
+    "standard": {
+      "access": 357,
+      "standard": 432,
+      "budget": 171,
+      "deadline": 40
+    },
+    "routed": {
+      "access": 357,
+      "standard": 202,
+      "compact": 342,
+      "deadline": 15,
+      "budget": 84
+    },
+    "routed_redactions": 505,
+    "standard_usd": 0.450384,
+    "routed_usd": 0.260526,
+    "savings_pct": 42.15,
+    "standard_mean_ms": 1709,
+    "routed_mean_ms": 1302
+  },
+  {
+    "requests": 1000,
+    "complex_share": 0.5,
+    "paired": 432,
+    "standard": {
+      "access": 357,
+      "standard": 432,
+      "budget": 171,
+      "deadline": 40
+    },
+    "routed": {
+      "access": 357,
+      "standard": 236,
+      "compact": 284,
+      "deadline": 20,
+      "budget": 103
+    },
+    "routed_redactions": 486,
+    "standard_usd": 0.450354,
+    "routed_usd": 0.289061,
+    "savings_pct": 35.81,
+    "standard_mean_ms": 1709,
+    "routed_mean_ms": 1363
+  },
+  {
+    "requests": 1000,
+    "complex_share": 0.6,
+    "paired": 432,
+    "standard": {
+      "access": 357,
+      "standard": 432,
+      "budget": 171,
+      "deadline": 40
+    },
+    "routed": {
+      "access": 357,
+      "standard": 275,
+      "compact": 226,
+      "deadline": 26,
+      "budget": 116
+    },
+    "routed_redactions": 466,
+    "standard_usd": 0.450318,
+    "routed_usd": 0.322768,
+    "savings_pct": 28.32,
+    "standard_mean_ms": 1709,
+    "routed_mean_ms": 1434
+  },
+  {
+    "requests": 1000,
+    "complex_share": 0.7,
+    "paired": 432,
+    "standard": {
+      "access": 357,
+      "standard": 432,
+      "budget": 171,
+      "deadline": 40
+    },
+    "routed": {
+      "access": 357,
+      "standard": 317,
+      "budget": 139,
+      "deadline": 29,
+      "compact": 158
+    },
+    "routed_redactions": 446,
+    "standard_usd": 0.450312,
+    "routed_usd": 0.357355,
+    "savings_pct": 20.64,
+    "standard_mean_ms": 1709,
+    "routed_mean_ms": 1509
+  },
+  {
+    "requests": 1000,
+    "complex_share": 0.8,
+    "paired": 432,
+    "standard": {
+      "access": 357,
+      "standard": 432,
+      "budget": 171,
+      "deadline": 40
+    },
+    "routed": {
+      "access": 357,
+      "standard": 353,
+      "budget": 149,
+      "deadline": 31,
+      "compact": 110
+    },
+    "routed_redactions": 434,
+    "standard_usd": 0.450273,
+    "routed_usd": 0.38767,
+    "savings_pct": 13.9,
+    "standard_mean_ms": 1709,
+    "routed_mean_ms": 1573
+  },
+  {
+    "requests": 1000,
+    "complex_share": 0.9,
+    "paired": 432,
+    "standard": {
+      "access": 357,
+      "standard": 432,
+      "budget": 171,
+      "deadline": 40
+    },
+    "routed": {
+      "access": 357,
+      "standard": 402,
+      "budget": 156,
+      "deadline": 34,
+      "compact": 51
+    },
+    "routed_redactions": 428,
+    "standard_usd": 0.450249,
+    "routed_usd": 0.425459,
+    "savings_pct": 5.51,
+    "standard_mean_ms": 1709,
+    "routed_mean_ms": 1656
+  },
+  {
+    "requests": 1000,
+    "complex_share": 1.0,
+    "paired": 432,
+    "standard": {
+      "access": 357,
+      "standard": 432,
+      "budget": 171,
+      "deadline": 40
+    },
+    "routed": {
+      "access": 357,
+      "standard": 432,
+      "budget": 171,
+      "deadline": 40
+    },
+    "routed_redactions": 406,
+    "standard_usd": 0.450225,
+    "routed_usd": 0.450225,
+    "savings_pct": 0.0,
+    "standard_mean_ms": 1709,
+    "routed_mean_ms": 1709
+  }
+]
